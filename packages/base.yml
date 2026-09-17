@@ -33,9 +33,9 @@ external_components:
 logger:
   level: INFO
 
-# ota:
- # - platform: esphome
- #   password: !secret ota_password
+ota:
+  - platform: esphome
+    password: !secret ota_password
 
 wifi:
   networks:
